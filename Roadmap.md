@@ -90,10 +90,25 @@ Forms contains inputs elements.
 
 ## Components
 
-Components are designed to be plugged on elements defined in the markup, and styled _via_ the previous mixins. They are VanillaJS chunks of code, ready to be embed in final builds, and that acts like jQuery plugins (but w/o the need of jQuery).
+Components are designed to be plugged on elements defined in the markup, and styled _via_ the previous mixins. They are VanillaJS chunks of code, ready to be embed in final builds, and that acts like jQuery plugins (but w/o the need of jQuery). Maybe we should use a webcomponent framework like [Bosonic](https://bosonic.github.io/) for this components.
+
+- **Dropdown**: add JS interactions to dropdown (open, close, auto-positionning…)
+- **Popup**: same as dropdown in floatting mode
+- **Autosuggest**:
+- **Datepicker**:
 
 
 ## Behaviors
+
+Behaviors are smalls chunks of libraries that can be injected inside existing views (whatever is your view language/tool/framework) using `Object.assign`. This way it provides an API-like to access the component and interact with it. We should declare for each a `init` method that can be called by the instance view recipient to target the concerned DOM element and bind the behaviors.
+
+As long as we use [Marionette](http://marionettejs.com/) as our main frontend framework, each behaviors should have a [Marionette behavior](http://marionettejs.com/docs/v2.4.4/marionette.behavior.html) wrapper to exposes it to Marionette ItemViews instances. We can imagine to do same things to other frameworks (React, VueJS) as long as we need them in our frontend apps development stack.
+
+- **Search** : offers an API to send search terms / filters and get results, debounce input, etc
+- **Tags**: offers an API to give existing tags collection, and hook to send updates
+- **Form**: validation process and form result builder that exports a JS object that represent the form
+- **Modal**: modal (dialog, confirm…) runtimes (oopen, close, handle reponses, block interactions on backdrop, etc)
+- **Keyboard**: if your framework doesn't offers a pretty solution to deal with keyboard shortcuts, this behavior do the trick
 
 
 ## Configs
