@@ -61,7 +61,7 @@ Collections are way to display an homogeneous set of units.
 ### Modules
 Modules are top components, defined as a widget element, which also uses an associated _Component_ JS part, and exposed an _API_ to let the app interact with the module.
 
-- **Search**: a search bar, offers an API to send search termes / filters and get results. May have a collapsed dropdown to display associated filters.
+- **Search**: a search bar, may have a collapsed dropdown to display associated filters.
 - **Tags**:
   - _read_ mode: a block that display tags associated to the content. May have variants: `inline`, `compact`, `list`…
   - _write_ mode: an input field that provides typeahead and free-add tags
@@ -90,6 +90,7 @@ Forms contains inputs elements.
 
 ## Components
 
+Components are designed to be plugged on elements defined in the markup, and styled _via_ the previous mixins. They are VanillaJS chunks of code, ready to be embed in final builds, and that acts like jQuery plugins (but w/o the need of jQuery).
 
 
 ## Behaviors
