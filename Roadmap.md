@@ -44,7 +44,7 @@ Cozy-ui can provides set of transitions and animations adapted for top modules o
 Elements are small units used to build interfaces.
 
 - **Spinner**: a loader, with an optional dimmer, using `aria-busy` by default
-- **Icons**: an SVG sprite icons, callable with classes, focused on `<i>` tags, applicable to different elements (buttons, badges…) with variants (`shaped`, `rounded`…)
+- **Icons**: an SVG sprite icons, callable with classes, applicable to different elements (buttons, badges…) with variants (`shaped`, `rounded`…)
 - **Avatars**: a variant of icons, but used with an external ressource IMG instead of an element of the icons sprite
 - **Tooltips**: small, contextual popup that flow out on user interactions (maybe use [aria-tips](https://github.com/m4dz/aria-tips))
 - **Badges**: small visual chunks to display content classification (counters, etc). May have a `pointer` class to add a triangle pointer.
