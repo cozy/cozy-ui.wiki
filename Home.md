@@ -1,1 +1,8 @@
-Welcome to the cozy-ui wiki!
+![Cozy Logo](https://raw.github.com/cozy/cozy-setup/gh-pages/assets/images/happycloud.png)
+#  Welcome to the Cozy-UI wiki!
+
+For more information about the React Components library, just get to the [Styleguist](https://cozy.github.io/cozy-ui/react/).
+
+For more information about the CSS library, just get to the [Styleguide](https://cozy.github.io/cozy-ui/styleguide/)
+
+Also you can take alook at the roadmap
