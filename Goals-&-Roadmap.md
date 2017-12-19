@@ -46,3 +46,12 @@ For the near future, the first goal is to stabilise the library, document it and
 - [ ] Documentation everything carefully to ease the use of the library from external developers
 - [ ] Fix the bugs, extend and enhance already existing components
 - [ ] Add more components to the library
+  - [ ] `<Layout />` component
+  - [ ] `<OnBoarding />` component
+  - [ ] `<Tile />` component
+  - [ ] `<Hero />` component
+  - [ ] `<Form />` component
+  - [ ] `<Field />` component
+  - [ ] `<Label />` component
+  - [ ] `<Input />` component
+  - [ ] SVG icons everywhere
