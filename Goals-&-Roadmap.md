@@ -1,4 +1,4 @@
-# Cozy-UI Goals
+# Cozy-UI Roadmap
 
 CSS UI aims to become a full-frontend framework to help developers to create easily Cozy apps without pain by assembling ready-to-use frontend components.
 
@@ -20,26 +20,7 @@ The goal here is to import strictly what you need to build your app while settin
 
 As time goes, the library shall grow.
 
-## Pick what you need
-
-As there is no CSS classes at all, you can just create you own classes and `@import` the components you need, with or without [CSS-modules](https://github.com/css-modules/css-modules).
-
-``` stylus
-.my-button-class {
-   @extend $button
-}
-```
-📌 Only what you `@extend` will be added to the output CSS, what you don't use and don't need will stay in the library.
-
-## The vanilla way
-
-If you prefer vanilla CSS, a stylesheet is available and ready to load :
-```
-<link media="all" rel="stylesheet" href="styles/cozy-ui.min.css" />
-```
-You can then apply the classes you need.
-
-# The road so far…
+## The road so far…
 
 For the near future, the first goal is to stabilise the library, document it and make it grow with more and more components with style always apart from JS components
 
@@ -55,3 +36,19 @@ For the near future, the first goal is to stabilise the library, document it and
   - [ ] `<Label />` component
   - [ ] `<Input />` component
   - [ ] SVG icons everywhere
+
+## Alternatively…
+If you can't or won't use React, as there is no CSS classes at all, you can just create you own classes and `@import` the components you need, with or without [CSS-modules](https://github.com/css-modules/css-modules).
+
+``` stylus
+.my-button-class {
+   @extend $button
+}
+```
+📌 Only what you `@extend` will be added to the output CSS, what you don't use and don't need will stay in the library.
+
+If you prefer vanilla CSS over Stylus, a stylesheet is also available and ready to load :
+```
+<link media="all" rel="stylesheet" href="styles/cozy-ui.min.css" />
+```
+You can then apply the classes you need.
