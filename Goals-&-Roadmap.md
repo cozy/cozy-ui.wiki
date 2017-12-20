@@ -33,17 +33,17 @@ As there is no CSS classes at all, you can just create you own classes and `@imp
 
 ## The vanilla way
 
-For those who don't like [CSS-modules](https://github.com/css-modules/css-modules) and/or Stylus, a vanilla built CSS is available and ready to load by writing
+If you prefer vanilla CSS, a stylesheet is available and ready to load :
 ```
 <link media="all" rel="stylesheet" href="styles/cozy-ui.min.css" />
 ```
-and apply the classes you need at your disposal.
+You can then apply the classes you need.
 
 # The road so far…
 
-For the near future, the first goal is to stabilise the library, document it and make it grow with more and more components with style always apart form JS components
+For the near future, the first goal is to stabilise the library, document it and make it grow with more and more components with style always apart from JS components
 
-- [ ] Documentation everything carefully to ease the use of the library from external developers
+- [ ] Document everything carefully to ease the use of the library from external developers
 - [ ] Fix the bugs, extend and enhance already existing components
 - [ ] Add more components to the library
   - [ ] `<Layout />` component
