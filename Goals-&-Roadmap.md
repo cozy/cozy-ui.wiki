@@ -12,7 +12,7 @@ It is developed to be as flexible as possible. We use *Stylus* as a preprocessor
 ## React components
 
 There is several React components available, from the the simpliest ones like `<Button />` to the more complex ones like `<Modal />`.
-Just like Brad Frost's Atomic Design, those simple components are assembled to make the biggest functionnal part possible and make it easier for you to use.
+Just like [Brad Frost's Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/), those simple components are assembled to make the biggest functionnal part possible and make it easier for you to use.
 
 Those available components are listed on a dedicated [styleguist](https://cozy.github.io/cozy-ui/react/).
 
