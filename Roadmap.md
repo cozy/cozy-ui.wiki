@@ -7,6 +7,6 @@
 - [ ] Implementation of a MUI theme
   - [ ] POC with Menu Component
   - [ ] Make most of basic values reusable vars for MUI theme or any utility class
-- [ ] Enhance existing components (CF [Enhancement issues](https://github.com/cozy/cozy-ui/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Aenhancement))
-- [ ] Various maintenance & debugging (CF [Bug issues](https://github.com/cozy/cozy-ui/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Abug))
+- [ ] Enhance existing components (See [Enhancement issues](https://github.com/cozy/cozy-ui/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Aenhancement))
+- [ ] Various maintenance & debugging (See [Bug issues](https://github.com/cozy/cozy-ui/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Abug))
 
