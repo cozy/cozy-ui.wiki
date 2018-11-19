@@ -3,11 +3,11 @@
 CSS UI aims to become a full-frontend framework to help developers to create easily Cozy apps without pain by assembling ready-to-use frontend components.
 
 It is developed to be as flexible as possible. We use *Stylus* as a preprocessor and made `$placeholders` instead of classes so you can import them smartly. That way you can:
-- If you're using ReactJS for you app, just import our included ready-to-use components
+- If you're using ReactJS for you app, import our included ready-to-use components
 - If you're using any other JS framework: 
   - import those placeholders with [CSS-modules](https://github.com/css-modules/css-modules)
   - create your own CSS classes and importing those placeholders within
-- build your own vanilla CSS library with every classes exported and load this CSS file in you document's `<head>`
+- build your own vanilla CSS library with every classes exported and load this CSS file in your document's `<head>`
 
 ## React components
 
@@ -20,25 +20,8 @@ The goal here is to import strictly what you need to build your app while settin
 
 As time goes, the library shall grow.
 
-## The road so far…
-
-For the near future, the first goal is to stabilise the library, document it and make it grow with more and more components with style always apart from JS components
-
-- [ ] Document everything carefully to ease the use of the library from external developers
-- [ ] Fix the bugs, extend and enhance already existing components
-- [ ] Add more components to the library
-  - [ ] `<Layout />` component
-  - [ ] `<OnBoarding />` component
-  - [ ] `<Tile />` component
-  - [ ] `<Hero />` component
-  - [ ] `<Form />` component
-  - [ ] `<Field />` component
-  - [ ] `<Label />` component
-  - [ ] `<Input />` component
-  - [ ] SVG icons everywhere
-
 ## Alternatively…
-If you can't or won't use React, as there is no CSS classes at all, you can just create you own classes and `@import` the components you need, with or without [CSS-modules](https://github.com/css-modules/css-modules).
+If you can't or won't use React, as there is no CSS classes at all, you can create you own classes and `@import` the components you need, with or without [CSS-modules](https://github.com/css-modules/css-modules).
 
 ``` stylus
 .my-button-class {
