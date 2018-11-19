@@ -1,4 +1,4 @@
-# Cozy-UI Roadmap
+# Cozy-UI Goals
 
 CSS UI aims to become a full-frontend framework to help developers to create easily Cozy apps without pain by assembling ready-to-use frontend components.
 
