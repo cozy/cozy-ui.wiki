@@ -9,10 +9,10 @@ The overarching goals are:
 
 More specifically, the upcoming work will focus on:
 
-- Fixing existing bugs: css order, B2B theming problems…
-- Enhancements: having a complete icon set, reduced css weight, integration with the cozy-bar…
+- Fixing existing bugs: css order, B2B theming problems, etc
+- Enhancements: having a complete icon set, reduced css weight, integration with the cozy-bar, etc
 - Documentation: which files need to be included for which use cases, add the missing docs for existing components
-- New components: Mostly listed in the issues, for example tables, #820, #660 or #710…
+- New components: Mostly listed in the issues, for example tables, #820, #660 or #710.
 
 ______
 
